@@ -1,0 +1,81 @@
+<section class="section stage stage--diagnosis" id="discover" data-section="discover">
+  <div class="section-heading section-heading--split">
+    <div>
+      <p class="step-label"><span>01</span> 과부하 발견하기</p>
+      <h2>바쁜 저녁,<br />흔들리는 주문 카드</h2>
+    </div>
+    <p>
+      평소엔 괜찮아 보이지만 변경이 몰리면 문제가 드러납니다.
+      아래 스위치를 켜서 한곳에 뭉친 역할들이 어떻게 서로를 흔드는지 관찰해보세요.
+    </p>
+  </div>
+
+  <div class="stress-board" data-stress-board>
+    <div class="stress-board__topbar">
+      <div class="evening-switch">
+        <span class="evening-switch__icon" aria-hidden="true">
+          <svg><use href="./assets/icons.svg#moon"></use></svg>
+        </span>
+        <span><small>상황</small><strong data-stress-label>평온한 오후</strong></span>
+        <button class="toggle" type="button" role="switch" aria-checked="false" data-stress-toggle>
+          <span></span><em>바쁜 저녁 켜기</em>
+        </button>
+      </div>
+      <div class="load-meter" aria-label="주문 카드 부담">
+        <span>카드의 부담</span>
+        <div class="load-meter__bar"><i data-load-bar></i></div>
+        <strong data-load-value>24%</strong>
+      </div>
+    </div>
+
+    <div class="stress-board__canvas">
+      <div class="pulse-ring pulse-ring--one" aria-hidden="true"></div>
+      <div class="pulse-ring pulse-ring--two" aria-hidden="true"></div>
+
+      <article class="order-monolith" data-order-monolith>
+        <header>
+          <span class="app-dot"><svg aria-hidden="true"><use href="./assets/icons.svg#bag"></use></svg></span>
+          <span><small>한강분식</small><strong>주문 #1842</strong></span>
+          <em data-order-state>접수 완료</em>
+        </header>
+        <div class="order-monolith__body">
+          <div class="mini-task" data-task-pulse="order">
+            <svg aria-hidden="true"><use href="./assets/icons.svg#receipt"></use></svg>
+            <span><small>주문</small><strong>떡볶이 외 2개</strong></span>
+          </div>
+          <div class="mini-task" data-task-pulse="contact">
+            <svg aria-hidden="true"><use href="./assets/icons.svg#user"></use></svg>
+            <span><small>받는 분</small><strong>김초보 · 010 •••• 1208</strong></span>
+          </div>
+          <div class="mini-task" data-task-pulse="address">
+            <svg aria-hidden="true"><use href="./assets/icons.svg#pin"></use></svg>
+            <span><small>배달지</small><strong>마포구 월드컵로 12</strong></span>
+          </div>
+          <div class="mini-task" data-task-pulse="payment">
+            <svg aria-hidden="true"><use href="./assets/icons.svg#wallet"></use></svg>
+            <span><small>결제</small><strong>23,500원 · 카드</strong></span>
+          </div>
+          <div class="mini-task" data-task-pulse="notice">
+            <svg aria-hidden="true"><use href="./assets/icons.svg#bell"></use></svg>
+            <span><small>알림</small><strong>문 앞 도착 시 알려주세요</strong></span>
+          </div>
+        </div>
+      </article>
+
+      <div class="change-signal change-signal--address" data-change-signal>
+        <svg aria-hidden="true"><use href="./assets/icons.svg#pin"></use></svg><span>주소 수정</span>
+      </div>
+      <div class="change-signal change-signal--payment" data-change-signal>
+        <svg aria-hidden="true"><use href="./assets/icons.svg#wallet"></use></svg><span>결제 변경</span>
+      </div>
+      <div class="change-signal change-signal--notice" data-change-signal>
+        <svg aria-hidden="true"><use href="./assets/icons.svg#bell"></use></svg><span>알림 변경</span>
+      </div>
+    </div>
+
+    <div class="insight-strip" data-stress-insight>
+      <span class="insight-strip__icon"><svg aria-hidden="true"><use href="./assets/icons.svg#spark"></use></svg></span>
+      <p><strong>아직은 평온해요.</strong> 바쁜 저녁을 켜면 서로 다른 변경이 한 카드로 몰려듭니다.</p>
+    </div>
+  </div>
+</section>

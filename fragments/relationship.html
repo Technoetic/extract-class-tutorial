@@ -1,0 +1,59 @@
+<section class="section stage stage--relationship" id="connect" data-section="connect">
+  <div class="section-heading section-heading--center">
+    <p class="step-label"><span>03</span> 관계 다시 잇기</p>
+    <h2>나눴다고, 멀어진 건 아니에요</h2>
+    <p>각자 한 가지 역할에 집중하면서 필요한 순간에는 가볍게 서로를 바라봅니다.</p>
+  </div>
+
+  <div class="relationship-map" data-relationship-map>
+    <div class="relationship-map__canvas">
+      <svg class="connection-lines" viewBox="0 0 1000 430" preserveAspectRatio="none" aria-hidden="true">
+        <path class="connection-path connection-path--delivery" d="M 390 215 C 500 215, 500 96, 610 96"></path>
+        <path class="connection-path connection-path--payment" d="M 390 215 C 500 215, 500 334, 610 334"></path>
+        <circle class="connection-packet connection-packet--delivery" r="7">
+          <animateMotion dur="2.4s" repeatCount="indefinite" path="M 390 215 C 500 215, 500 96, 610 96"></animateMotion>
+        </circle>
+        <circle class="connection-packet connection-packet--payment" r="7">
+          <animateMotion dur="2.8s" repeatCount="indefinite" path="M 390 215 C 500 215, 500 334, 610 334"></animateMotion>
+        </circle>
+      </svg>
+
+      <article class="relation-node relation-node--order">
+        <span class="relation-node__icon class-symbol--coral"><svg aria-hidden="true"><use href="./assets/icons.svg#bag"></use></svg></span>
+        <small>주문</small>
+        <strong>무엇을, 언제</strong>
+        <div class="relation-node__tags"><span>메뉴</span><span>상태</span></div>
+        <i class="node-port node-port--right" aria-hidden="true"></i>
+      </article>
+      <article class="relation-node relation-node--delivery">
+        <i class="node-port node-port--left" aria-hidden="true"></i>
+        <span class="relation-node__icon class-symbol--mint"><svg aria-hidden="true"><use href="./assets/icons.svg#scooter"></use></svg></span>
+        <small>배달 정보</small>
+        <strong>누구에게, 어디로</strong>
+        <div class="relation-node__tags"><span>연락처</span><span>주소</span></div>
+      </article>
+      <article class="relation-node relation-node--payment">
+        <i class="node-port node-port--left" aria-hidden="true"></i>
+        <span class="relation-node__icon class-symbol--violet"><svg aria-hidden="true"><use href="./assets/icons.svg#wallet"></use></svg></span>
+        <small>결제 정보</small>
+        <strong>어떻게 지불했는지</strong>
+        <div class="relation-node__tags"><span>결제 수단</span><span>환불</span></div>
+      </article>
+
+      <div class="relation-message relation-message--delivery">
+        <span>주문이 묻습니다</span><strong>“어디로 보내면 될까?”</strong>
+      </div>
+      <div class="relation-message relation-message--payment">
+        <span>주문이 묻습니다</span><strong>“결제가 끝났을까?”</strong>
+      </div>
+    </div>
+
+    <div class="relationship-map__controls">
+      <button class="button button--dark" type="button" data-connection-toggle aria-pressed="false">
+        <svg aria-hidden="true"><use href="./assets/icons.svg#link"></use></svg>
+        관계 흐름 켜기
+      </button>
+      <p data-connection-copy><strong>지금은 각자 쉬는 중.</strong> 관계 흐름을 켜서 협력하는 모습을 확인하세요.</p>
+    </div>
+  </div>
+</section>

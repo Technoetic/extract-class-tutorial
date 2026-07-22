@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="코드 없이 직접 분리하며 배우는 마틴 파울러의 Extract Class 인터랙티브 튜토리얼"
+    />
+    <title>Extract Class — 가볍게 나누는 연습</title>
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/stages.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">학습 내용으로 건너뛰기</a>
+
+    <header class="site-header" aria-label="학습 진행 메뉴">
+      <a class="brand" href="#start" aria-label="Extract Class 처음으로">
+        <span class="brand__mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="brand__text">Extract <strong>Class</strong></span>
+      </a>
+
+      <nav class="progress-nav" aria-label="학습 단계">
+        <a class="progress-nav__item is-active" href="#discover" data-progress-link="discover">
+          <span>01</span><em>발견</em>
+        </a>
+        <a class="progress-nav__item" href="#separate" data-progress-link="separate">
+          <span>02</span><em>분리</em>
+        </a>
+        <a class="progress-nav__item" href="#connect" data-progress-link="connect">
+          <span>03</span><em>연결</em>
+        </a>
+        <a class="progress-nav__item" href="#practice" data-progress-link="practice">
+          <span>04</span><em>적용</em>
+        </a>
+      </nav>
+
+      <div class="header-status" aria-label="완료한 활동">
+        <span class="header-status__dot"></span>
+        <strong data-completion-count>0</strong><span>/ 4</span>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <div data-fragment="hero"></div>
+      <div data-fragment="diagnosis"></div>
+      <div data-fragment="lab"></div>
+      <div data-fragment="relationship"></div>
+      <div data-fragment="compare"></div>
+      <div data-fragment="practice"></div>
+      <div data-fragment="recap"></div>
+    </main>
+
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+    <noscript>
+      <div class="noscript-message">이 튜토리얼은 직접 움직이며 배우는 활동을 위해 JavaScript가 필요합니다.</div>
+    </noscript>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

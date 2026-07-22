@@ -1,0 +1,54 @@
+<section class="hero section" id="start" data-section="start">
+  <div class="hero__copy">
+    <p class="eyebrow"><span>Martin Fowler’s Refactoring</span> · 초보자 실습</p>
+    <h1>
+      한 카드가<br />
+      <span class="hero__accent">너무 바쁘다면?</span>
+    </h1>
+    <p class="hero__lead">
+      배달 앱의 주문 카드 하나가 주문, 주소, 결제, 알림까지 모두 떠안았습니다.
+      뭉친 역할을 알맞은 자리로 옮기며 <strong>Extract Class</strong>를 감각적으로 익혀보세요.
+    </p>
+    <div class="hero__actions">
+      <a class="button button--primary" href="#discover">
+        직접 살펴보기
+        <svg aria-hidden="true"><use href="./assets/icons.svg#arrow-down"></use></svg>
+      </a>
+      <span class="microcopy"><i aria-hidden="true"></i> 약 5분 · 코드 없음</span>
+    </div>
+  </div>
+
+  <div class="hero-orbit" data-hero-orbit aria-label="역할이 한곳에 뭉친 모습을 표현한 그림">
+    <div class="hero-orbit__glow" aria-hidden="true"></div>
+    <button class="orbit-pill orbit-pill--one" data-orbit-task="주문 상태" style="--i: 0">
+      <svg aria-hidden="true"><use href="./assets/icons.svg#receipt"></use></svg>
+      주문 상태
+    </button>
+    <button class="orbit-pill orbit-pill--two" data-orbit-task="배달 주소" style="--i: 1">
+      <svg aria-hidden="true"><use href="./assets/icons.svg#pin"></use></svg>
+      배달 주소
+    </button>
+    <button class="orbit-pill orbit-pill--three" data-orbit-task="결제 수단" style="--i: 2">
+      <svg aria-hidden="true"><use href="./assets/icons.svg#wallet"></use></svg>
+      결제 수단
+    </button>
+    <button class="orbit-pill orbit-pill--four" data-orbit-task="도착 알림" style="--i: 3">
+      <svg aria-hidden="true"><use href="./assets/icons.svg#bell"></use></svg>
+      도착 알림
+    </button>
+    <button class="orbit-pill orbit-pill--five" data-orbit-task="연락처" style="--i: 4">
+      <svg aria-hidden="true"><use href="./assets/icons.svg#user"></use></svg>
+      연락처
+    </button>
+
+    <div class="hero-orbit__core">
+      <div class="core-icon" aria-hidden="true">
+        <svg><use href="./assets/icons.svg#bag"></use></svg>
+      </div>
+      <p>주문 카드</p>
+      <strong data-orbit-message>역할 5개를<br />혼자 처리 중</strong>
+      <span class="core-load"><i></i><i></i><i></i></span>
+    </div>
+    <p class="orbit-tip">주변 역할을 눌러보세요</p>
+  </div>
+</section>

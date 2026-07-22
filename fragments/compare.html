@@ -1,0 +1,54 @@
+<section class="section stage stage--compare" data-section="connect">
+  <div class="section-heading section-heading--split section-heading--compact">
+    <div>
+      <p class="mini-label">BEFORE ↔ AFTER</p>
+      <h2>경계를 움직여<br />차이를 느껴보세요</h2>
+    </div>
+    <p>내용은 사라지지 않았습니다. 단지 각 정보가 바뀌는 이유에 맞는 집을 찾았습니다.</p>
+  </div>
+
+  <div class="compare-slider" data-compare-slider style="--split: 50%">
+    <div class="compare-scene compare-scene--before">
+      <span class="compare-label compare-label--before">나누기 전</span>
+      <div class="before-blob" aria-hidden="true"></div>
+      <article class="compare-monolith">
+        <span class="compare-monolith__icon"><svg aria-hidden="true"><use href="./assets/icons.svg#bag"></use></svg></span>
+        <small>모든 역할이 한곳에</small>
+        <strong>주문 카드</strong>
+        <div class="compare-monolith__items">
+          <i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i>
+          <i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i>
+        </div>
+        <em>변경 이유 3개</em>
+      </article>
+      <div class="scribble scribble--one" aria-hidden="true"></div>
+      <div class="scribble scribble--two" aria-hidden="true"></div>
+    </div>
+
+    <div class="compare-scene compare-scene--after">
+      <span class="compare-label compare-label--after">나눈 후</span>
+      <div class="after-orbit after-orbit--one" aria-hidden="true"></div>
+      <div class="after-orbit after-orbit--two" aria-hidden="true"></div>
+      <div class="after-cards">
+        <article class="after-card after-card--order">
+          <span><svg aria-hidden="true"><use href="./assets/icons.svg#bag"></use></svg></span>
+          <small>주문</small><strong>메뉴 · 상태</strong>
+        </article>
+        <article class="after-card after-card--delivery">
+          <span><svg aria-hidden="true"><use href="./assets/icons.svg#scooter"></use></svg></span>
+          <small>배달 정보</small><strong>연락처 · 주소</strong>
+        </article>
+        <article class="after-card after-card--payment">
+          <span><svg aria-hidden="true"><use href="./assets/icons.svg#wallet"></use></svg></span>
+          <small>결제 정보</small><strong>결제 · 환불</strong>
+        </article>
+      </div>
+      <p class="after-caption"><span aria-hidden="true">✓</span> 한 클래스, 한 가지 변경 이유</p>
+    </div>
+
+    <div class="compare-divider" aria-hidden="true">
+      <span><svg><use href="./assets/icons.svg#arrows-horizontal"></use></svg></span>
+    </div>
+    <input type="range" min="8" max="92" value="50" aria-label="나누기 전과 후 비교" data-compare-input />
+  </div>
+</section>

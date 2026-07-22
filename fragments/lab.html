@@ -1,0 +1,112 @@
+<section class="section stage stage--lab" id="separate" data-section="separate">
+  <div class="section-heading section-heading--split">
+    <div>
+      <p class="step-label"><span>02</span> 책임 분리하기</p>
+      <h2>서로 다른 이유로 바뀌는<br />정보를 꺼내주세요</h2>
+    </div>
+    <div class="instruction-card">
+      <span class="instruction-card__hand" aria-hidden="true">
+        <svg><use href="./assets/icons.svg#hand"></use></svg>
+      </span>
+      <p><strong>카드를 끌어서</strong> 어울리는 새 자리로 옮겨보세요.<br />누른 뒤 목적지를 눌러도 됩니다.</p>
+    </div>
+  </div>
+
+  <div class="extract-lab" data-extract-lab>
+    <div class="lab-toolbar">
+      <div class="lab-progress">
+        <span>분리한 역할</span>
+        <div class="lab-progress__dots" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </div>
+        <strong><span data-lab-count>0</span> / 4</strong>
+      </div>
+      <button class="text-button" type="button" data-hint-button>
+        <svg aria-hidden="true"><use href="./assets/icons.svg#bulb"></use></svg>
+        힌트 보기
+      </button>
+    </div>
+
+    <div class="class-workspace">
+      <article class="class-card class-card--source" data-drop-zone="order" aria-label="주문 클래스">
+        <header class="class-card__header">
+          <span class="class-symbol class-symbol--coral"><svg aria-hidden="true"><use href="./assets/icons.svg#bag"></use></svg></span>
+          <span><small>지금의 클래스</small><strong>주문</strong></span>
+          <em class="load-badge" data-source-load>역할 6개</em>
+        </header>
+        <div class="class-card__tasks" data-source-tasks>
+          <button class="responsibility is-fixed" type="button" data-responsibility="menu" data-target="order" disabled>
+            <svg aria-hidden="true"><use href="./assets/icons.svg#receipt"></use></svg>
+            <span><strong>메뉴와 수량</strong><small>주문이 바뀔 때 함께 바뀌어요</small></span>
+            <i class="responsibility__lock"><svg aria-hidden="true"><use href="./assets/icons.svg#lock"></use></svg></i>
+          </button>
+          <button class="responsibility is-fixed" type="button" data-responsibility="status" data-target="order" disabled>
+            <svg aria-hidden="true"><use href="./assets/icons.svg#clock"></use></svg>
+            <span><strong>주문 상태</strong><small>접수부터 도착까지 따라가요</small></span>
+            <i class="responsibility__lock"><svg aria-hidden="true"><use href="./assets/icons.svg#lock"></use></svg></i>
+          </button>
+          <button class="responsibility" type="button" draggable="true" data-responsibility="recipient" data-target="delivery">
+            <svg aria-hidden="true"><use href="./assets/icons.svg#user"></use></svg>
+            <span><strong>받는 분 연락처</strong><small>배달 정보와 함께 바뀌어요</small></span>
+            <i class="responsibility__grip" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></i>
+          </button>
+          <button class="responsibility" type="button" draggable="true" data-responsibility="address" data-target="delivery">
+            <svg aria-hidden="true"><use href="./assets/icons.svg#pin"></use></svg>
+            <span><strong>주소와 요청사항</strong><small>배달지가 바뀔 때 함께 바뀌어요</small></span>
+            <i class="responsibility__grip" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></i>
+          </button>
+          <button class="responsibility" type="button" draggable="true" data-responsibility="method" data-target="payment">
+            <svg aria-hidden="true"><use href="./assets/icons.svg#wallet"></use></svg>
+            <span><strong>결제 수단</strong><small>결제 정책과 함께 바뀌어요</small></span>
+            <i class="responsibility__grip" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></i>
+          </button>
+          <button class="responsibility" type="button" draggable="true" data-responsibility="refund" data-target="payment">
+            <svg aria-hidden="true"><use href="./assets/icons.svg#return"></use></svg>
+            <span><strong>환불과 영수증</strong><small>결제가 취소될 때 함께 바뀌어요</small></span>
+            <i class="responsibility__grip" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></i>
+          </button>
+        </div>
+        <p class="class-card__caption">주문 자체가 기억할 것</p>
+      </article>
+
+      <div class="extract-arrow" aria-hidden="true">
+        <span></span><svg><use href="./assets/icons.svg#arrow-right"></use></svg><span></span>
+      </div>
+
+      <div class="target-stack">
+        <article class="class-card class-card--target class-card--delivery" data-drop-zone="delivery" tabindex="0" role="button" aria-label="배달 정보 클래스. 여기에 관련 역할 놓기">
+          <header class="class-card__header">
+            <span class="class-symbol class-symbol--mint"><svg aria-hidden="true"><use href="./assets/icons.svg#scooter"></use></svg></span>
+            <span><small>새 클래스</small><strong>배달 정보</strong></span>
+            <em class="empty-badge">비어 있음</em>
+          </header>
+          <div class="class-card__tasks class-card__tasks--target" data-target-tasks="delivery">
+            <div class="drop-placeholder">
+              <span>＋</span><p>배달 때문에<br />바뀌는 역할</p>
+            </div>
+          </div>
+          <p class="class-card__caption">받는 장소와 사람을 기억할 것</p>
+        </article>
+
+        <article class="class-card class-card--target class-card--payment" data-drop-zone="payment" tabindex="0" role="button" aria-label="결제 정보 클래스. 여기에 관련 역할 놓기">
+          <header class="class-card__header">
+            <span class="class-symbol class-symbol--violet"><svg aria-hidden="true"><use href="./assets/icons.svg#wallet"></use></svg></span>
+            <span><small>새 클래스</small><strong>결제 정보</strong></span>
+            <em class="empty-badge">비어 있음</em>
+          </header>
+          <div class="class-card__tasks class-card__tasks--target" data-target-tasks="payment">
+            <div class="drop-placeholder">
+              <span>＋</span><p>결제 때문에<br />바뀌는 역할</p>
+            </div>
+          </div>
+          <p class="class-card__caption">돈의 흐름을 기억할 것</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="lab-feedback" aria-live="polite" data-lab-feedback>
+      <span><svg aria-hidden="true"><use href="./assets/icons.svg#cursor"></use></svg></span>
+      <p><strong>첫 역할을 골라보세요.</strong> “무엇 때문에 함께 바뀌는가?”가 단서입니다.</p>
+    </div>
+  </div>
+</section>

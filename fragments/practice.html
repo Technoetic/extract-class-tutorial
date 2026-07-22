@@ -1,0 +1,90 @@
+<section class="section stage stage--practice" id="practice" data-section="practice">
+  <div class="section-heading section-heading--center">
+    <p class="step-label"><span>04</span> 다른 앱에 적용하기</p>
+    <h2>이번에는 당신이 경계를 그어보세요</h2>
+    <p>익숙한 앱 속에도 너무 많은 일을 맡은 카드가 숨어 있습니다.</p>
+  </div>
+
+  <div class="scenario-quiz" data-scenario-quiz>
+    <div class="scenario-tabs" role="tablist" aria-label="연습 사례">
+      <button type="button" role="tab" aria-selected="true" data-scenario-tab="music">
+        <span><svg aria-hidden="true"><use href="./assets/icons.svg#music"></use></svg></span>음악 앱
+      </button>
+      <button type="button" role="tab" aria-selected="false" data-scenario-tab="map">
+        <span><svg aria-hidden="true"><use href="./assets/icons.svg#map"></use></svg></span>지도 앱
+      </button>
+      <button type="button" role="tab" aria-selected="false" data-scenario-tab="market">
+        <span><svg aria-hidden="true"><use href="./assets/icons.svg#tag"></use></svg></span>중고거래 앱
+      </button>
+    </div>
+
+    <div class="scenario-panel" data-scenario-panel="music">
+      <article class="scenario-visual scenario-visual--music">
+        <div class="album-art" aria-hidden="true"><i></i><span>PLAY</span></div>
+        <div class="scenario-visual__title"><small>나의 플레이리스트</small><strong>금요일의 리듬</strong><span>32곡 · 1시간 48분</span></div>
+        <div class="scenario-field"><svg aria-hidden="true"><use href="./assets/icons.svg#music"></use></svg><span>최근 들은 곡<strong>Midnight Walk</strong></span></div>
+        <div class="scenario-field scenario-field--odd"><svg aria-hidden="true"><use href="./assets/icons.svg#wallet"></use></svg><span>다음 결제<strong>8월 12일 · 10,900원</strong></span></div>
+        <div class="scenario-field scenario-field--odd"><svg aria-hidden="true"><use href="./assets/icons.svg#card"></use></svg><span>결제 카드<strong>•••• 4821</strong></span></div>
+      </article>
+      <div class="scenario-question">
+        <p class="scenario-count">사례 1 / 3</p>
+        <h3>플레이리스트에서<br />무엇을 꺼내면 좋을까요?</h3>
+        <p>음악을 고치는 이유와 다르게 바뀌는 정보 묶음을 찾아보세요.</p>
+        <div class="answer-list">
+          <button type="button" data-answer="wrong">최근 재생 기록 <span>→</span></button>
+          <button type="button" data-answer="correct">결제 정보 <span>→</span></button>
+          <button type="button" data-answer="wrong">플레이리스트 제목 <span>→</span></button>
+        </div>
+        <div class="answer-feedback" aria-live="polite" data-answer-feedback></div>
+      </div>
+    </div>
+
+    <div class="scenario-panel" data-scenario-panel="map" hidden>
+      <article class="scenario-visual scenario-visual--map">
+        <div class="map-grid" aria-hidden="true"><i></i><i></i><i></i><span></span><b></b></div>
+        <div class="scenario-visual__title"><small>저장한 장소</small><strong>우리 집</strong><span>서울 마포구 · 집</span></div>
+        <div class="scenario-field"><svg aria-hidden="true"><use href="./assets/icons.svg#pin"></use></svg><span>장소 메모<strong>후문으로 들어오기</strong></span></div>
+        <div class="scenario-field scenario-field--odd"><svg aria-hidden="true"><use href="./assets/icons.svg#bell"></use></svg><span>출발 알림<strong>평일 오전 8:10</strong></span></div>
+        <div class="scenario-field scenario-field--odd"><svg aria-hidden="true"><use href="./assets/icons.svg#clock"></use></svg><span>혼잡 확인<strong>출발 15분 전</strong></span></div>
+      </article>
+      <div class="scenario-question">
+        <p class="scenario-count">사례 2 / 3</p>
+        <h3>저장한 장소에서<br />무엇을 꺼내면 좋을까요?</h3>
+        <p>장소가 바뀌지 않아도 따로 자주 바뀌는 묶음을 찾아보세요.</p>
+        <div class="answer-list">
+          <button type="button" data-answer="wrong">장소 메모 <span>→</span></button>
+          <button type="button" data-answer="wrong">도로 정보 <span>→</span></button>
+          <button type="button" data-answer="correct">이동 알림 설정 <span>→</span></button>
+        </div>
+        <div class="answer-feedback" aria-live="polite" data-answer-feedback></div>
+      </div>
+    </div>
+
+    <div class="scenario-panel" data-scenario-panel="market" hidden>
+      <article class="scenario-visual scenario-visual--market">
+        <div class="market-photo" aria-hidden="true"><span></span><i></i><b></b></div>
+        <div class="scenario-visual__title"><small>판매 글</small><strong>원목 스툴 판매해요</strong><span>18,000원 · 연남동</span></div>
+        <div class="scenario-field"><svg aria-hidden="true"><use href="./assets/icons.svg#tag"></use></svg><span>상품 상태<strong>사용감 적음</strong></span></div>
+        <div class="scenario-field scenario-field--odd"><svg aria-hidden="true"><use href="./assets/icons.svg#user"></use></svg><span>판매자 신뢰<strong>매너 온도 39.8°</strong></span></div>
+        <div class="scenario-field scenario-field--odd"><svg aria-hidden="true"><use href="./assets/icons.svg#star"></use></svg><span>판매 이력<strong>최근 거래 18회</strong></span></div>
+      </article>
+      <div class="scenario-question">
+        <p class="scenario-count">사례 3 / 3</p>
+        <h3>판매 글에서<br />무엇을 꺼내면 좋을까요?</h3>
+        <p>다른 판매 글에서도 계속 다시 쓰일 정보 묶음을 찾아보세요.</p>
+        <div class="answer-list">
+          <button type="button" data-answer="correct">판매자 프로필 <span>→</span></button>
+          <button type="button" data-answer="wrong">상품 가격 <span>→</span></button>
+          <button type="button" data-answer="wrong">상품 사진 <span>→</span></button>
+        </div>
+        <div class="answer-feedback" aria-live="polite" data-answer-feedback></div>
+      </div>
+    </div>
+
+    <div class="quiz-progress" aria-label="사례 풀이 진행도">
+      <span data-quiz-progress="music"></span>
+      <span data-quiz-progress="map"></span>
+      <span data-quiz-progress="market"></span>
+    </div>
+  </div>
+</section>
